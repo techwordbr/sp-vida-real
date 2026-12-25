@@ -2,9 +2,9 @@
 
 Jogo mundo aberto 3D inspirado em São Paulo, otimizado para rodar localmente no celular Android.
 
-## ⬇️ Baixar o APK (v1.0.0)
+## ⬇️ Baixar o APK (v2.0.0)
 
-👉 **[Clique aqui para baixar `SaoPauloVidaReal.apk` (v1.0.0 — Download Direto)](https://github.com/techwordbr/sp-vida-real/raw/refs/heads/main/download/SaoPauloVidaReal.apk)**
+👉 **[Clique aqui para baixar `SaoPauloVidaReal.apk` (v2.0.0 — Download Direto)](https://github.com/techwordbr/sp-vida-real/raw/refs/heads/main/download/SaoPauloVidaReal.apk)**
 
 Ou abra a pasta [`download/SaoPauloVidaReal.apk`](https://github.com/techwordbr/sp-vida-real/blob/main/download/SaoPauloVidaReal.apk) e clique em **Download raw file**.
 
@@ -22,3 +22,7 @@ Ou abra a pasta [`download/SaoPauloVidaReal.apk`](https://github.com/techwordbr/
 2. Abra o arquivo baixado no seu celular.
 3. Se o Android pedir permissão, ative **Permitir desta fonte** / **Instalar apps desconhecidos**.
 4. Toque em **Instalar** e abra o app **SP Vida Real 3D**!
+
+## Novidades v2.0.0
+- Correção: o app não fecha mais ao abrir (Android 11+).
+- Proteção contra falhas do motor gráfico (WebView/WebGL).
