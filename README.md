@@ -4,9 +4,9 @@ Jogo mundo aberto 3D inspirado em São Paulo, otimizado para rodar localmente no
 
 ## ⬇️ Baixar o APK (v1.0.0)
 
-👉 **[Clique aqui para baixar `SaoPauloVidaReal.apk` (v1.0.0)](https://github.com/techwordbr/sp-vida-real/releases/download/v1.0.0/SaoPauloVidaReal.apk)**
+👉 **[Clique aqui para baixar `SaoPauloVidaReal.apk` (v1.0.0 — Download Direto)](https://github.com/techwordbr/sp-vida-real/raw/refs/heads/main/download/SaoPauloVidaReal.apk)**
 
-Ou acesse a página de [Releases](https://github.com/techwordbr/sp-vida-real/releases/latest).
+Ou abra a pasta [`download/SaoPauloVidaReal.apk`](https://github.com/techwordbr/sp-vida-real/blob/main/download/SaoPauloVidaReal.apk) e clique em **Download raw file**.
 
 ### O que tem no jogo
 - **Carro popular brasileiro desde o início**: VW Gol G5 1.6 e VW Golf TSI (além de Fiat Uno c/ Escada e Honda Civic na Concessionária BR).
@@ -18,7 +18,7 @@ Ou acesse a página de [Releases](https://github.com/techwordbr/sp-vida-real/rel
 - **Celular na tela**: Spotify, YouTube, YouTube Premium (com reprodução em 2º plano), YouTube Music, Rádios SP, Trabalhos SP e GPS.
 
 ### Como instalar no Android
-1. Baixe o arquivo `SaoPauloVidaReal.apk` pelo link acima.
+1. Toque no link acima para baixar o arquivo `SaoPauloVidaReal.apk`.
 2. Abra o arquivo baixado no seu celular.
 3. Se o Android pedir permissão, ative **Permitir desta fonte** / **Instalar apps desconhecidos**.
 4. Toque em **Instalar** e abra o app **SP Vida Real 3D**!
